@@ -21393,7 +21393,11 @@
   "model_raw": null,
   "ctx_adj": null,
   "session": "pm",
-  "result": null,
+  "result": {
+   "hg": 1,
+   "ag": 5,
+   "source": "The Odds API"
+  },
   "versions": {
    "pm": {
     "model": null,
@@ -22364,7 +22368,11 @@
    "O25": 0.0
   },
   "session": "am",
-  "result": null,
+  "result": {
+   "hg": 1,
+   "ag": 2,
+   "source": "football-data"
+  },
   "versions": {
    "pm": {
     "model": {
@@ -22456,7 +22464,11 @@
   },
   "ctx_adj": null,
   "session": "am",
-  "result": null,
+  "result": {
+   "hg": 0,
+   "ag": 1,
+   "source": "football-data"
+  },
   "versions": {
    "pm": {
     "model": {
@@ -22552,7 +22564,11 @@
    "O25": 0.0
   },
   "session": "am",
-  "result": null,
+  "result": {
+   "hg": 0,
+   "ag": 0,
+   "source": "football-data"
+  },
   "versions": {
    "pm": {
     "model": {
@@ -22604,6 +22620,4680 @@
       "selection": "U25",
       "odds": 1.55,
       "edge": 0.1608,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-02|Coventry|Ipswich",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-01",
+  "home": "Coventry",
+  "away": "Ipswich",
+  "bj_date": "2026-12-02",
+  "bj_time": "04:00",
+  "day": "2026-12-01",
+  "model": {
+   "H": 0.4925,
+   "D": 0.2376,
+   "A": 0.2699,
+   "O25": 0.6915
+  },
+  "market": {
+   "H": 0.3929,
+   "D": 0.2712,
+   "A": 0.3359,
+   "O25": 0.5675,
+   "U25": 0.4325
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "O25",
+    "odds": 1.78,
+    "edge": 0.231,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": {
+   "O25": {
+    "pro": 0,
+    "con": 0,
+    "lean": "中性",
+    "why": []
+   }
+  },
+  "model_raw": {
+   "H": 0.4925,
+   "D": 0.2376,
+   "A": 0.2699,
+   "O25": 0.6915
+  },
+  "ctx_adj": {
+   "H": 0.0,
+   "D": 0.0,
+   "A": 0.0,
+   "O25": 0.0
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4925,
+     "D": 0.2376,
+     "A": 0.2699,
+     "O25": 0.6915
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "O25",
+      "odds": 1.78,
+      "edge": 0.231,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-03|Sociedad|Real Madrid",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-02",
+  "home": "Sociedad",
+  "away": "Real Madrid",
+  "bj_date": "2026-12-03",
+  "bj_time": "02:00",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.1761,
+   "D": 0.2127,
+   "A": 0.6112,
+   "O25": 0.6359
+  },
+  "market": {
+   "H": 0.1454,
+   "D": 0.1687,
+   "A": 0.6858,
+   "O25": 0.7452,
+   "U25": 0.2548
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 5.5,
+    "edge": 0.1699,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "H",
+    "odds": 6.25,
+    "edge": 0.1009,
+    "tags": [
+     "冷门",
+     "高赔"
+    ]
+   }
+  ],
+  "context": {
+   "D": {
+    "pro": 1,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "Sociedad三天内还有比赛，可能轮换"
+    ]
+   },
+   "H": {
+    "pro": 0,
+    "con": 1,
+    "lean": "削弱",
+    "why": [
+     "−Sociedad三天内还有比赛，可能轮换"
+    ]
+   }
+  },
+  "model_raw": {
+   "H": 0.1761,
+   "D": 0.2127,
+   "A": 0.6112,
+   "O25": 0.6359
+  },
+  "ctx_adj": {
+   "H": -0.015,
+   "D": 0.0075,
+   "A": 0.0075,
+   "O25": 0.0
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.1761,
+     "D": 0.2127,
+     "A": 0.6112,
+     "O25": 0.6359
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 5.5,
+      "edge": 0.1699,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "H",
+      "odds": 6.25,
+      "edge": 0.1009,
+      "tags": [
+       "冷门",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-03|Chelsea|Crystal Palace",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-02",
+  "home": "Chelsea",
+  "away": "Crystal Palace",
+  "bj_date": "2026-12-03",
+  "bj_time": "03:30",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.5733,
+   "D": 0.2294,
+   "A": 0.1973,
+   "O25": 0.6466
+  },
+  "market": {
+   "H": 0.6275,
+   "D": 0.2008,
+   "A": 0.1717,
+   "O25": 0.6558,
+   "U25": 0.3442
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 4.75,
+    "edge": 0.0897,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "A",
+    "odds": 5.7,
+    "edge": 0.1245,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": {
+   "D": {
+    "pro": 3,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "Chelsea三天内还有比赛，可能轮换",
+     "Crystal Palace三天内还有比赛，可能轮换",
+     "天气（降雨）通常压低进球"
+    ]
+   },
+   "A": {
+    "pro": 2,
+    "con": 1,
+    "lean": "支持",
+    "why": [
+     "Chelsea三天内还有比赛，可能轮换",
+     "Chelsea战意较弱",
+     "−Crystal Palace三天内还有比赛，可能轮换"
+    ]
+   }
+  },
+  "model_raw": {
+   "H": 0.5733,
+   "D": 0.2294,
+   "A": 0.1973,
+   "O25": 0.6466
+  },
+  "ctx_adj": {
+   "H": -0.0225,
+   "D": 0.0225,
+   "A": 0.0,
+   "O25": -0.02
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.5733,
+     "D": 0.2294,
+     "A": 0.1973,
+     "O25": 0.6466
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 4.75,
+      "edge": 0.0897,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "A",
+      "odds": 5.7,
+      "edge": 0.1245,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-03|Hull|Nott'm Forest",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-02",
+  "home": "Hull",
+  "away": "Nott'm Forest",
+  "bj_date": "2026-12-03",
+  "bj_time": "03:30",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.4514,
+   "D": 0.2984,
+   "A": 0.2503,
+   "O25": 0.3855
+  },
+  "market": {
+   "H": 0.2371,
+   "D": 0.2612,
+   "A": 0.5017,
+   "O25": 0.5004,
+   "U25": 0.4996
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 3.75,
+    "edge": 0.1189,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 1.96,
+    "edge": 0.2045,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": {
+   "D": {
+    "pro": 2,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "Hull三天内还有比赛，可能轮换",
+     "Nott'm Forest三天内还有比赛，可能轮换"
+    ]
+   },
+   "U25": {
+    "pro": 0,
+    "con": 0,
+    "lean": "中性",
+    "why": []
+   }
+  },
+  "model_raw": {
+   "H": 0.4514,
+   "D": 0.2984,
+   "A": 0.2503,
+   "O25": 0.3855
+  },
+  "ctx_adj": {
+   "H": -0.0075,
+   "D": 0.015,
+   "A": -0.0075,
+   "O25": 0.0
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4514,
+     "D": 0.2984,
+     "A": 0.2503,
+     "O25": 0.3855
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 3.75,
+      "edge": 0.1189,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 1.96,
+      "edge": 0.2045,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-03|Liverpool|Sunderland",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-02",
+  "home": "Liverpool",
+  "away": "Sunderland",
+  "bj_date": "2026-12-03",
+  "bj_time": "03:30",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.6431,
+   "D": 0.224,
+   "A": 0.1329,
+   "O25": 0.4946
+  },
+  "market": {
+   "H": 0.7596,
+   "D": 0.1579,
+   "A": 0.0825,
+   "O25": 0.6202,
+   "U25": 0.3798
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 5.8,
+    "edge": 0.2995,
+    "tags": [
+     "冷门",
+     "高赔"
+    ]
+   }
+  ],
+  "context": {
+   "D": {
+    "pro": 1,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "Liverpool三天内还有比赛，可能轮换"
+    ]
+   }
+  },
+  "model_raw": {
+   "H": 0.6431,
+   "D": 0.224,
+   "A": 0.1329,
+   "O25": 0.4946
+  },
+  "ctx_adj": {
+   "H": -0.015,
+   "D": 0.0075,
+   "A": 0.0075,
+   "O25": 0.0
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.6431,
+     "D": 0.224,
+     "A": 0.1329,
+     "O25": 0.4946
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 5.8,
+      "edge": 0.2995,
+      "tags": [
+       "冷门",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-03|Man City|Leeds",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-02",
+  "home": "Man City",
+  "away": "Leeds",
+  "bj_date": "2026-12-03",
+  "bj_time": "03:30",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.594,
+   "D": 0.237,
+   "A": 0.169,
+   "O25": 0.5138
+  },
+  "market": {
+   "H": 0.6027,
+   "D": 0.2148,
+   "A": 0.1825,
+   "O25": 0.6047,
+   "U25": 0.3953
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "U25",
+    "odds": 2.42,
+    "edge": 0.1765,
+    "tags": [
+     "价值"
+    ]
+   },
+   {
+    "selection": "D",
+    "odds": 4.41,
+    "edge": 0.0453,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": {
+   "U25": {
+    "pro": 0,
+    "con": 0,
+    "lean": "中性",
+    "why": []
+   },
+   "D": {
+    "pro": 2,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "Man City三天内还有比赛，可能轮换",
+     "Leeds三天内还有比赛，可能轮换"
+    ]
+   }
+  },
+  "model_raw": {
+   "H": 0.594,
+   "D": 0.237,
+   "A": 0.169,
+   "O25": 0.5138
+  },
+  "ctx_adj": {
+   "H": -0.0075,
+   "D": 0.015,
+   "A": -0.0075,
+   "O25": 0.0
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.594,
+     "D": 0.237,
+     "A": 0.169,
+     "O25": 0.5138
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "U25",
+      "odds": 2.42,
+      "edge": 0.1765,
+      "tags": [
+       "价值"
+      ]
+     },
+     {
+      "selection": "D",
+      "odds": 4.41,
+      "edge": 0.0453,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-03|Aston Villa|Everton",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-02",
+  "home": "Aston Villa",
+  "away": "Everton",
+  "bj_date": "2026-12-03",
+  "bj_time": "04:15",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.4665,
+   "D": 0.2826,
+   "A": 0.2509,
+   "O25": 0.4483
+  },
+  "market": {
+   "H": 0.4961,
+   "D": 0.2517,
+   "A": 0.2522,
+   "O25": 0.5659,
+   "U25": 0.4341
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 3.87,
+    "edge": 0.0937,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.22,
+    "edge": 0.2247,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": {
+   "D": {
+    "pro": 1,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "Aston Villa三天内还有比赛，可能轮换"
+    ]
+   },
+   "U25": {
+    "pro": 0,
+    "con": 0,
+    "lean": "中性",
+    "why": []
+   }
+  },
+  "model_raw": {
+   "H": 0.4665,
+   "D": 0.2826,
+   "A": 0.2509,
+   "O25": 0.4483
+  },
+  "ctx_adj": {
+   "H": -0.015,
+   "D": 0.0075,
+   "A": 0.0075,
+   "O25": 0.0
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4665,
+     "D": 0.2826,
+     "A": 0.2509,
+     "O25": 0.4483
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 3.87,
+      "edge": 0.0937,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.22,
+      "edge": 0.2247,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-03|Bournemouth|Brighton",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-02",
+  "home": "Bournemouth",
+  "away": "Brighton",
+  "bj_date": "2026-12-03",
+  "bj_time": "04:15",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.4013,
+   "D": 0.2761,
+   "A": 0.3226,
+   "O25": 0.5313
+  },
+  "market": {
+   "H": 0.4468,
+   "D": 0.2597,
+   "A": 0.2936,
+   "O25": 0.5705,
+   "U25": 0.4295
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "A",
+    "odds": 3.35,
+    "edge": 0.0807,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.25,
+    "edge": 0.0545,
+    "tags": [
+     "价值"
+    ]
+   },
+   {
+    "selection": "D",
+    "odds": 3.8,
+    "edge": 0.0493,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": {
+   "A": {
+    "pro": 1,
+    "con": 1,
+    "lean": "中性",
+    "why": [
+     "Bournemouth三天内还有比赛，可能轮换",
+     "−Brighton三天内还有比赛，可能轮换"
+    ]
+   },
+   "U25": {
+    "pro": 1,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "天气（降雨）通常压低进球"
+    ]
+   },
+   "D": {
+    "pro": 3,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "Bournemouth三天内还有比赛，可能轮换",
+     "Brighton三天内还有比赛，可能轮换",
+     "天气（降雨）通常压低进球"
+    ]
+   }
+  },
+  "model_raw": {
+   "H": 0.4013,
+   "D": 0.2761,
+   "A": 0.3226,
+   "O25": 0.5313
+  },
+  "ctx_adj": {
+   "H": -0.0075,
+   "D": 0.015,
+   "A": -0.0075,
+   "O25": -0.02
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4013,
+     "D": 0.2761,
+     "A": 0.3226,
+     "O25": 0.5313
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "A",
+      "odds": 3.35,
+      "edge": 0.0807,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.25,
+      "edge": 0.0545,
+      "tags": [
+       "价值"
+      ]
+     },
+     {
+      "selection": "D",
+      "odds": 3.8,
+      "edge": 0.0493,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-03|Brentford|Arsenal",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-02",
+  "home": "Brentford",
+  "away": "Arsenal",
+  "bj_date": "2026-12-03",
+  "bj_time": "04:15",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.2296,
+   "D": 0.2748,
+   "A": 0.4956,
+   "O25": 0.4632
+  },
+  "market": {
+   "H": 0.2359,
+   "D": 0.2538,
+   "A": 0.5104,
+   "O25": 0.5353,
+   "U25": 0.4647
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "U25",
+    "odds": 2.07,
+    "edge": 0.1112,
+    "tags": [
+     "价值"
+    ]
+   },
+   {
+    "selection": "D",
+    "odds": 3.8,
+    "edge": 0.0442,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": {
+   "U25": {
+    "pro": 0,
+    "con": 0,
+    "lean": "中性",
+    "why": []
+   },
+   "D": {
+    "pro": 1,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "Brentford三天内还有比赛，可能轮换"
+    ]
+   }
+  },
+  "model_raw": {
+   "H": 0.2296,
+   "D": 0.2748,
+   "A": 0.4956,
+   "O25": 0.4632
+  },
+  "ctx_adj": {
+   "H": -0.015,
+   "D": 0.0075,
+   "A": 0.0075,
+   "O25": 0.0
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.2296,
+     "D": 0.2748,
+     "A": 0.4956,
+     "O25": 0.4632
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "U25",
+      "odds": 2.07,
+      "edge": 0.1112,
+      "tags": [
+       "价值"
+      ]
+     },
+     {
+      "selection": "D",
+      "odds": 3.8,
+      "edge": 0.0442,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-03|Newcastle|Man United",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-02",
+  "home": "Newcastle",
+  "away": "Man United",
+  "bj_date": "2026-12-03",
+  "bj_time": "04:15",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.4689,
+   "D": 0.2526,
+   "A": 0.2785,
+   "O25": 0.6407
+  },
+  "market": {
+   "H": 0.4184,
+   "D": 0.2427,
+   "A": 0.3389,
+   "O25": 0.6641,
+   "U25": 0.3359
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "H",
+    "odds": 2.39,
+    "edge": 0.1206,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": {
+   "H": {
+    "pro": 1,
+    "con": 1,
+    "lean": "中性",
+    "why": [
+     "Man United三天内还有比赛，可能轮换",
+     "−Newcastle战意较弱"
+    ]
+   }
+  },
+  "model_raw": {
+   "H": 0.4689,
+   "D": 0.2526,
+   "A": 0.2785,
+   "O25": 0.6407
+  },
+  "ctx_adj": {
+   "H": -0.0075,
+   "D": 0.015,
+   "A": -0.0075,
+   "O25": 0.0
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4689,
+     "D": 0.2526,
+     "A": 0.2785,
+     "O25": 0.6407
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "H",
+      "odds": 2.39,
+      "edge": 0.1206,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-03|Barcelona|Ath Madrid",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-02",
+  "home": "Barcelona",
+  "away": "Ath Madrid",
+  "bj_date": "2026-12-03",
+  "bj_time": "04:30",
+  "day": "2026-12-02",
+  "model": {
+   "H": 0.6374,
+   "D": 0.1965,
+   "A": 0.1661,
+   "O25": 0.7118
+  },
+  "market": {
+   "H": 0.7055,
+   "D": 0.159,
+   "A": 0.1354,
+   "O25": 0.7804,
+   "U25": 0.2196
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "U25",
+    "odds": 4.0,
+    "edge": 0.1528,
+    "tags": [
+     "价值"
+    ]
+   },
+   {
+    "selection": "D",
+    "odds": 5.82,
+    "edge": 0.1436,
+    "tags": [
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "A",
+    "odds": 6.75,
+    "edge": 0.1213,
+    "tags": [
+     "冷门",
+     "高赔"
+    ]
+   }
+  ],
+  "context": {
+   "U25": {
+    "pro": 0,
+    "con": 0,
+    "lean": "中性",
+    "why": []
+   },
+   "D": {
+    "pro": 1,
+    "con": 0,
+    "lean": "支持",
+    "why": [
+     "Barcelona三天内还有比赛，可能轮换"
+    ]
+   },
+   "A": {
+    "pro": 1,
+    "con": 1,
+    "lean": "中性",
+    "why": [
+     "Barcelona三天内还有比赛，可能轮换",
+     "−Ath Madrid战意较弱"
+    ]
+   }
+  },
+  "model_raw": {
+   "H": 0.6374,
+   "D": 0.1965,
+   "A": 0.1661,
+   "O25": 0.7118
+  },
+  "ctx_adj": {
+   "H": -0.0075,
+   "D": 0.015,
+   "A": -0.0075,
+   "O25": 0.0
+  },
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.6374,
+     "D": 0.1965,
+     "A": 0.1661,
+     "O25": 0.7118
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "U25",
+      "odds": 4.0,
+      "edge": 0.1528,
+      "tags": [
+       "价值"
+      ]
+     },
+     {
+      "selection": "D",
+      "odds": 5.82,
+      "edge": 0.1436,
+      "tags": [
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "A",
+      "odds": 6.75,
+      "edge": 0.1213,
+      "tags": [
+       "冷门",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-04|Tottenham|Fulham",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-03",
+  "home": "Tottenham",
+  "away": "Fulham",
+  "bj_date": "2026-12-04",
+  "bj_time": "04:00",
+  "day": "2026-12-03",
+  "model": {
+   "H": 0.4099,
+   "D": 0.2888,
+   "A": 0.3013,
+   "O25": 0.463
+  },
+  "market": {
+   "H": 0.5678,
+   "D": 0.2377,
+   "A": 0.1945,
+   "O25": 0.5503,
+   "U25": 0.4497
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 4.1,
+    "edge": 0.1841,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.17,
+    "edge": 0.1654,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.4099,
+   "D": 0.2888,
+   "A": 0.3013,
+   "O25": 0.463
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4099,
+     "D": 0.2888,
+     "A": 0.3013,
+     "O25": 0.463
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 4.1,
+      "edge": 0.1841,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.17,
+      "edge": 0.1654,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-05|Bologna|Roma",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-04",
+  "home": "Bologna",
+  "away": "Roma",
+  "bj_date": "2026-12-05",
+  "bj_time": "03:45",
+  "day": "2026-12-04",
+  "model": {
+   "H": 0.2251,
+   "D": 0.2556,
+   "A": 0.5193,
+   "O25": 0.4921
+  },
+  "market": {
+   "H": 0.1923,
+   "D": 0.2267,
+   "A": 0.5811,
+   "O25": 0.5765,
+   "U25": 0.4235
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "H",
+    "odds": 5.0,
+    "edge": 0.1256,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "D",
+    "odds": 4.25,
+    "edge": 0.0862,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.27,
+    "edge": 0.1529,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.2251,
+   "D": 0.2556,
+   "A": 0.5193,
+   "O25": 0.4921
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.2251,
+     "D": 0.2556,
+     "A": 0.5193,
+     "O25": 0.4921
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "H",
+      "odds": 5.0,
+      "edge": 0.1256,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "D",
+      "odds": 4.25,
+      "edge": 0.0862,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.27,
+      "edge": 0.1529,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-05|Alaves|Espanol",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-04",
+  "home": "Alaves",
+  "away": "Espanol",
+  "bj_date": "2026-12-05",
+  "bj_time": "04:00",
+  "day": "2026-12-04",
+  "model": {
+   "H": 0.4465,
+   "D": 0.2945,
+   "A": 0.259,
+   "O25": 0.3693
+  },
+  "market": {
+   "H": 0.5027,
+   "D": 0.2674,
+   "A": 0.2299,
+   "O25": 0.4658,
+   "U25": 0.5342
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 3.7,
+    "edge": 0.0897,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "A",
+    "odds": 4.25,
+    "edge": 0.1009,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 1.91,
+    "edge": 0.2046,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.4465,
+   "D": 0.2945,
+   "A": 0.259,
+   "O25": 0.3693
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4465,
+     "D": 0.2945,
+     "A": 0.259,
+     "O25": 0.3693
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 3.7,
+      "edge": 0.0897,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "A",
+      "odds": 4.25,
+      "edge": 0.1009,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 1.91,
+      "edge": 0.2046,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-05|Chelsea|Liverpool",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-05",
+  "home": "Chelsea",
+  "away": "Liverpool",
+  "bj_date": "2026-12-05",
+  "bj_time": "20:30",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.3212,
+   "D": 0.2548,
+   "A": 0.424,
+   "O25": 0.6497
+  },
+  "market": {
+   "H": 0.3038,
+   "D": 0.2422,
+   "A": 0.454,
+   "O25": 0.6529,
+   "U25": 0.3471
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "H",
+    "odds": 3.33,
+    "edge": 0.0698,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.3212,
+   "D": 0.2548,
+   "A": 0.424,
+   "O25": 0.6497
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.3212,
+     "D": 0.2548,
+     "A": 0.424,
+     "O25": 0.6497
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "H",
+      "odds": 3.33,
+      "edge": 0.0698,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-05|Real Racing Club de Santander|Deportivo La Coruña",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-05",
+  "home": "Real Racing Club de Santander",
+  "away": "Deportivo La Coruña",
+  "bj_date": "2026-12-05",
+  "bj_time": "21:00",
+  "day": "2026-12-05",
+  "model": null,
+  "market": {
+   "H": 0.42,
+   "D": 0.2535,
+   "A": 0.3264,
+   "O25": 0.613,
+   "U25": 0.387
+  },
+  "call": "H",
+  "picks": [],
+  "context": null,
+  "model_raw": null,
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": null,
+    "call": "H",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-05|Monza|Como",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-05",
+  "home": "Monza",
+  "away": "Como",
+  "bj_date": "2026-12-05",
+  "bj_time": "22:00",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.1188,
+   "D": 0.1838,
+   "A": 0.6974,
+   "O25": 0.5957
+  },
+  "market": {
+   "H": 0.1167,
+   "D": 0.1897,
+   "A": 0.6936,
+   "O25": 0.655,
+   "U25": 0.345
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "U25",
+    "odds": 2.65,
+    "edge": 0.0714,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.1188,
+   "D": 0.1838,
+   "A": 0.6974,
+   "O25": 0.5957
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.1188,
+     "D": 0.1838,
+     "A": 0.6974,
+     "O25": 0.5957
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "U25",
+      "odds": 2.65,
+      "edge": 0.0714,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-05|Aston Villa|Crystal Palace",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-05",
+  "home": "Aston Villa",
+  "away": "Crystal Palace",
+  "bj_date": "2026-12-05",
+  "bj_time": "23:00",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.5675,
+   "D": 0.2362,
+   "A": 0.1963,
+   "O25": 0.5847
+  },
+  "market": {
+   "H": 0.6052,
+   "D": 0.2127,
+   "A": 0.1821,
+   "O25": 0.6246,
+   "U25": 0.3754
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 4.42,
+    "edge": 0.0442,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.5675,
+   "D": 0.2362,
+   "A": 0.1963,
+   "O25": 0.5847
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.5675,
+     "D": 0.2362,
+     "A": 0.1963,
+     "O25": 0.5847
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 4.42,
+      "edge": 0.0442,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-05|Bournemouth|Hull",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-05",
+  "home": "Bournemouth",
+  "away": "Hull",
+  "bj_date": "2026-12-05",
+  "bj_time": "23:00",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.438,
+   "D": 0.2866,
+   "A": 0.2754,
+   "O25": 0.4254
+  },
+  "market": {
+   "H": 0.7145,
+   "D": 0.1778,
+   "A": 0.1077,
+   "O25": 0.6051,
+   "U25": 0.3949
+  },
+  "call": "H",
+  "picks": [],
+  "context": null,
+  "model_raw": {
+   "H": 0.438,
+   "D": 0.2866,
+   "A": 0.2754,
+   "O25": 0.4254
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.438,
+     "D": 0.2866,
+     "A": 0.2754,
+     "O25": 0.4254
+    },
+    "call": "H",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-05|Leeds|Ipswich",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-05",
+  "home": "Leeds",
+  "away": "Ipswich",
+  "bj_date": "2026-12-05",
+  "bj_time": "23:00",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.6587,
+   "D": 0.2065,
+   "A": 0.1348,
+   "O25": 0.6006
+  },
+  "market": {
+   "H": 0.6548,
+   "D": 0.2058,
+   "A": 0.1394,
+   "O25": 0.5708,
+   "U25": 0.4292
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "O25",
+    "odds": 1.76,
+    "edge": 0.057,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.6587,
+   "D": 0.2065,
+   "A": 0.1348,
+   "O25": 0.6006
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.6587,
+     "D": 0.2065,
+     "A": 0.1348,
+     "O25": 0.6006
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "O25",
+      "odds": 1.76,
+      "edge": 0.057,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-05|Man United|Coventry",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-05",
+  "home": "Man United",
+  "away": "Coventry",
+  "bj_date": "2026-12-05",
+  "bj_time": "23:00",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.5945,
+   "D": 0.2177,
+   "A": 0.1878,
+   "O25": 0.699
+  },
+  "market": {
+   "H": 0.6757,
+   "D": 0.181,
+   "A": 0.1434,
+   "O25": 0.6684,
+   "U25": 0.3316
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 5.2,
+    "edge": 0.1319,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "A",
+    "odds": 6.57,
+    "edge": 0.234,
+    "tags": [
+     "冷门",
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.5945,
+   "D": 0.2177,
+   "A": 0.1878,
+   "O25": 0.699
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.5945,
+     "D": 0.2177,
+     "A": 0.1878,
+     "O25": 0.699
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 5.2,
+      "edge": 0.1319,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "A",
+      "odds": 6.57,
+      "edge": 0.234,
+      "tags": [
+       "冷门",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-05|Vallecano|Levante",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-05",
+  "home": "Vallecano",
+  "away": "Levante",
+  "bj_date": "2026-12-05",
+  "bj_time": "23:15",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.4727,
+   "D": 0.2752,
+   "A": 0.2521,
+   "O25": 0.4463
+  },
+  "market": {
+   "H": 0.5433,
+   "D": 0.2388,
+   "A": 0.2179,
+   "O25": 0.5646,
+   "U25": 0.4354
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 4.04,
+    "edge": 0.112,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "A",
+    "odds": 4.37,
+    "edge": 0.1016,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.23,
+    "edge": 0.2347,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.4727,
+   "D": 0.2752,
+   "A": 0.2521,
+   "O25": 0.4463
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4727,
+     "D": 0.2752,
+     "A": 0.2521,
+     "O25": 0.4463
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 4.04,
+      "edge": 0.112,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "A",
+      "odds": 4.37,
+      "edge": 0.1016,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.23,
+      "edge": 0.2347,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-06|Frosinone|Inter",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-05",
+  "home": "Frosinone",
+  "away": "Inter",
+  "bj_date": "2026-12-06",
+  "bj_time": "01:00",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.1659,
+   "D": 0.1734,
+   "A": 0.6606,
+   "O25": 0.822
+  },
+  "market": {
+   "H": 0.1684,
+   "D": 0.1709,
+   "A": 0.6607,
+   "O25": 0.7893,
+   "U25": 0.2107
+  },
+  "call": "A",
+  "picks": [],
+  "context": null,
+  "model_raw": {
+   "H": 0.1659,
+   "D": 0.1734,
+   "A": 0.6606,
+   "O25": 0.822
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.1659,
+     "D": 0.1734,
+     "A": 0.6606,
+     "O25": 0.822
+    },
+    "call": "A",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-06|Nott'm Forest|Brighton",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-05",
+  "home": "Nott'm Forest",
+  "away": "Brighton",
+  "bj_date": "2026-12-06",
+  "bj_time": "01:30",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.3181,
+   "D": 0.2874,
+   "A": 0.3946,
+   "O25": 0.4774
+  },
+  "market": {
+   "H": 0.3396,
+   "D": 0.2675,
+   "A": 0.3928,
+   "O25": 0.5365,
+   "U25": 0.4635
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "U25",
+    "odds": 2.08,
+    "edge": 0.087,
+    "tags": [
+     "价值"
+    ]
+   },
+   {
+    "selection": "D",
+    "odds": 3.65,
+    "edge": 0.0489,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.3181,
+   "D": 0.2874,
+   "A": 0.3946,
+   "O25": 0.4774
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.3181,
+     "D": 0.2874,
+     "A": 0.3946,
+     "O25": 0.4774
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "U25",
+      "odds": 2.08,
+      "edge": 0.087,
+      "tags": [
+       "价值"
+      ]
+     },
+     {
+      "selection": "D",
+      "odds": 3.65,
+      "edge": 0.0489,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-06|Villarreal|Sociedad",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-05",
+  "home": "Villarreal",
+  "away": "Sociedad",
+  "bj_date": "2026-12-06",
+  "bj_time": "01:30",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.6089,
+   "D": 0.2094,
+   "A": 0.1818,
+   "O25": 0.6942
+  },
+  "market": {
+   "H": 0.5635,
+   "D": 0.2113,
+   "A": 0.2252,
+   "O25": 0.6928,
+   "U25": 0.3072
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "H",
+    "odds": 1.8,
+    "edge": 0.0959,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.6089,
+   "D": 0.2094,
+   "A": 0.1818,
+   "O25": 0.6942
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.6089,
+     "D": 0.2094,
+     "A": 0.1818,
+     "O25": 0.6942
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "H",
+      "odds": 1.8,
+      "edge": 0.0959,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-06|Napoli|Lecce",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-05",
+  "home": "Napoli",
+  "away": "Lecce",
+  "bj_date": "2026-12-06",
+  "bj_time": "03:45",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.6933,
+   "D": 0.2058,
+   "A": 0.101,
+   "O25": 0.4164
+  },
+  "market": {
+   "H": 0.7427,
+   "D": 0.1647,
+   "A": 0.0926,
+   "O25": 0.6047,
+   "U25": 0.3953
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 5.71,
+    "edge": 0.175,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.6933,
+   "D": 0.2058,
+   "A": 0.101,
+   "O25": 0.4164
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.6933,
+     "D": 0.2058,
+     "A": 0.101,
+     "O25": 0.4164
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 5.71,
+      "edge": 0.175,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-06|Brentford|Man City",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-05",
+  "home": "Brentford",
+  "away": "Man City",
+  "bj_date": "2026-12-06",
+  "bj_time": "04:00",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.2943,
+   "D": 0.2641,
+   "A": 0.4417,
+   "O25": 0.5856
+  },
+  "market": {
+   "H": 0.2633,
+   "D": 0.2348,
+   "A": 0.5019,
+   "O25": 0.6386,
+   "U25": 0.3614
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "H",
+    "odds": 3.7,
+    "edge": 0.0888,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "D",
+    "odds": 4.05,
+    "edge": 0.0695,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.62,
+    "edge": 0.0858,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.2943,
+   "D": 0.2641,
+   "A": 0.4417,
+   "O25": 0.5856
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.2943,
+     "D": 0.2641,
+     "A": 0.4417,
+     "O25": 0.5856
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "H",
+      "odds": 3.7,
+      "edge": 0.0888,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "D",
+      "odds": 4.05,
+      "edge": 0.0695,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.62,
+      "edge": 0.0858,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-06|Barcelona|Celta",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-05",
+  "home": "Barcelona",
+  "away": "Celta",
+  "bj_date": "2026-12-06",
+  "bj_time": "04:00",
+  "day": "2026-12-05",
+  "model": {
+   "H": 0.8063,
+   "D": 0.123,
+   "A": 0.0707,
+   "O25": 0.7492
+  },
+  "market": {
+   "H": 0.9062,
+   "D": 0.0672,
+   "A": 0.0266,
+   "O25": 0.8232,
+   "U25": 0.1768
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "U25",
+    "odds": 4.63,
+    "edge": 0.1614,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.8063,
+   "D": 0.123,
+   "A": 0.0707,
+   "O25": 0.7492
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.8063,
+     "D": 0.123,
+     "A": 0.0707,
+     "O25": 0.7492
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "U25",
+      "odds": 4.63,
+      "edge": 0.1614,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-06|Genoa|Torino",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-06",
+  "home": "Genoa",
+  "away": "Torino",
+  "bj_date": "2026-12-06",
+  "bj_time": "19:30",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.412,
+   "D": 0.2874,
+   "A": 0.3006,
+   "O25": 0.4059
+  },
+  "market": {
+   "H": 0.4303,
+   "D": 0.296,
+   "A": 0.2737,
+   "O25": 0.4203,
+   "U25": 0.5797
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "A",
+    "odds": 3.63,
+    "edge": 0.0913,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.412,
+   "D": 0.2874,
+   "A": 0.3006,
+   "O25": 0.4059
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.412,
+     "D": 0.2874,
+     "A": 0.3006,
+     "O25": 0.4059
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "A",
+      "odds": 3.63,
+      "edge": 0.0913,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-06|Osasuna|Elche",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-06",
+  "home": "Osasuna",
+  "away": "Elche",
+  "bj_date": "2026-12-06",
+  "bj_time": "21:00",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.4212,
+   "D": 0.2741,
+   "A": 0.3047,
+   "O25": 0.4978
+  },
+  "market": {
+   "H": 0.475,
+   "D": 0.2588,
+   "A": 0.2662,
+   "O25": 0.499,
+   "U25": 0.501
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "A",
+    "odds": 3.62,
+    "edge": 0.1028,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.4212,
+   "D": 0.2741,
+   "A": 0.3047,
+   "O25": 0.4978
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4212,
+     "D": 0.2741,
+     "A": 0.3047,
+     "O25": 0.4978
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "A",
+      "odds": 3.62,
+      "edge": 0.1028,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-06|Everton|Fulham",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-06",
+  "home": "Everton",
+  "away": "Fulham",
+  "bj_date": "2026-12-06",
+  "bj_time": "22:00",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.403,
+   "D": 0.3094,
+   "A": 0.2876,
+   "O25": 0.3612
+  },
+  "market": {
+   "H": 0.4105,
+   "D": 0.2744,
+   "A": 0.3152,
+   "O25": 0.5059,
+   "U25": 0.4941
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 3.55,
+    "edge": 0.0984,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.403,
+   "D": 0.3094,
+   "A": 0.2876,
+   "O25": 0.3612
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.403,
+     "D": 0.3094,
+     "A": 0.2876,
+     "O25": 0.3612
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 3.55,
+      "edge": 0.0984,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-06|Newcastle|Sunderland",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-06",
+  "home": "Newcastle",
+  "away": "Sunderland",
+  "bj_date": "2026-12-06",
+  "bj_time": "22:00",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.5281,
+   "D": 0.2675,
+   "A": 0.2044,
+   "O25": 0.4628
+  },
+  "market": {
+   "H": 0.5269,
+   "D": 0.2488,
+   "A": 0.2242,
+   "O25": 0.5436,
+   "U25": 0.4564
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 3.95,
+    "edge": 0.0565,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.12,
+    "edge": 0.1389,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.5281,
+   "D": 0.2675,
+   "A": 0.2044,
+   "O25": 0.4628
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.5281,
+     "D": 0.2675,
+     "A": 0.2044,
+     "O25": 0.4628
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 3.95,
+      "edge": 0.0565,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.12,
+      "edge": 0.1389,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-06|Lazio|Atalanta",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-06",
+  "home": "Lazio",
+  "away": "Atalanta",
+  "bj_date": "2026-12-06",
+  "bj_time": "22:00",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.4429,
+   "D": 0.2611,
+   "A": 0.296,
+   "O25": 0.5185
+  },
+  "market": {
+   "H": 0.4858,
+   "D": 0.2387,
+   "A": 0.2755,
+   "O25": 0.655,
+   "U25": 0.345
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 4.06,
+    "edge": 0.0602,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "A",
+    "odds": 3.55,
+    "edge": 0.0508,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.4429,
+   "D": 0.2611,
+   "A": 0.296,
+   "O25": 0.5185
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4429,
+     "D": 0.2611,
+     "A": 0.296,
+     "O25": 0.5185
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 4.06,
+      "edge": 0.0602,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "A",
+      "odds": 3.55,
+      "edge": 0.0508,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-06|Ath Bilbao|Real Madrid",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-06",
+  "home": "Ath Bilbao",
+  "away": "Real Madrid",
+  "bj_date": "2026-12-06",
+  "bj_time": "23:15",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.2073,
+   "D": 0.2474,
+   "A": 0.5453,
+   "O25": 0.5004
+  },
+  "market": {
+   "H": 0.1882,
+   "D": 0.2064,
+   "A": 0.6054,
+   "O25": 0.6463,
+   "U25": 0.3537
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 4.58,
+    "edge": 0.1331,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "H",
+    "odds": 4.97,
+    "edge": 0.0302,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.2073,
+   "D": 0.2474,
+   "A": 0.5453,
+   "O25": 0.5004
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.2073,
+     "D": 0.2474,
+     "A": 0.5453,
+     "O25": 0.5004
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 4.58,
+      "edge": 0.1331,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "H",
+      "odds": 4.97,
+      "edge": 0.0302,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "E0|2026-12-07|Tottenham|Arsenal",
+  "league": "E0",
+  "league_name": "英超",
+  "date": "2026-12-06",
+  "home": "Tottenham",
+  "away": "Arsenal",
+  "bj_date": "2026-12-07",
+  "bj_time": "00:30",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.1601,
+   "D": 0.2473,
+   "A": 0.5925,
+   "O25": 0.4571
+  },
+  "market": {
+   "H": 0.2575,
+   "D": 0.2636,
+   "A": 0.4789,
+   "O25": 0.5175,
+   "U25": 0.4825
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "A",
+    "odds": 2.08,
+    "edge": 0.2324,
+    "tags": [
+     "价值"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.02,
+    "edge": 0.0966,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.1601,
+   "D": 0.2473,
+   "A": 0.5925,
+   "O25": 0.4571
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.1601,
+     "D": 0.2473,
+     "A": 0.5925,
+     "O25": 0.4571
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "A",
+      "odds": 2.08,
+      "edge": 0.2324,
+      "tags": [
+       "价值"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.02,
+      "edge": 0.0966,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-07|Juventus|Udinese",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-06",
+  "home": "Juventus",
+  "away": "Udinese",
+  "bj_date": "2026-12-07",
+  "bj_time": "01:00",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.6212,
+   "D": 0.2252,
+   "A": 0.1536,
+   "O25": 0.485
+  },
+  "market": {
+   "H": 0.6938,
+   "D": 0.1941,
+   "A": 0.1121,
+   "O25": 0.54,
+   "U25": 0.46
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 5.0,
+    "edge": 0.1261,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.12,
+    "edge": 0.0918,
+    "tags": [
+     "价值"
+    ]
+   },
+   {
+    "selection": "A",
+    "odds": 8.5,
+    "edge": 0.3055,
+    "tags": [
+     "冷门",
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.6212,
+   "D": 0.2252,
+   "A": 0.1536,
+   "O25": 0.485
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.6212,
+     "D": 0.2252,
+     "A": 0.1536,
+     "O25": 0.485
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 5.0,
+      "edge": 0.1261,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.12,
+      "edge": 0.0918,
+      "tags": [
+       "价值"
+      ]
+     },
+     {
+      "selection": "A",
+      "odds": 8.5,
+      "edge": 0.3055,
+      "tags": [
+       "冷门",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-07|Getafe|Valencia",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-06",
+  "home": "Getafe",
+  "away": "Valencia",
+  "bj_date": "2026-12-07",
+  "bj_time": "01:30",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.3605,
+   "D": 0.3374,
+   "A": 0.3022,
+   "O25": 0.2427
+  },
+  "market": {
+   "H": 0.3922,
+   "D": 0.3136,
+   "A": 0.2942,
+   "O25": 0.3519,
+   "U25": 0.6481
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 3.16,
+    "edge": 0.0661,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 1.53,
+    "edge": 0.1586,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.3605,
+   "D": 0.3374,
+   "A": 0.3022,
+   "O25": 0.2427
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.3605,
+     "D": 0.3374,
+     "A": 0.3022,
+     "O25": 0.2427
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 3.16,
+      "edge": 0.0661,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 1.53,
+      "edge": 0.1586,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-07|Milan|Parma",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-06",
+  "home": "Milan",
+  "away": "Parma",
+  "bj_date": "2026-12-07",
+  "bj_time": "03:45",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.6854,
+   "D": 0.2008,
+   "A": 0.1138,
+   "O25": 0.4789
+  },
+  "market": {
+   "H": 0.8138,
+   "D": 0.1314,
+   "A": 0.0549,
+   "O25": 0.609,
+   "U25": 0.391
+  },
+  "call": "H",
+  "picks": [],
+  "context": null,
+  "model_raw": {
+   "H": 0.6854,
+   "D": 0.2008,
+   "A": 0.1138,
+   "O25": 0.4789
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.6854,
+     "D": 0.2008,
+     "A": 0.1138,
+     "O25": 0.4789
+    },
+    "call": "H",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-07|Ath Madrid|Betis",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-06",
+  "home": "Ath Madrid",
+  "away": "Betis",
+  "bj_date": "2026-12-07",
+  "bj_time": "04:00",
+  "day": "2026-12-06",
+  "model": {
+   "H": 0.5615,
+   "D": 0.2407,
+   "A": 0.1978,
+   "O25": 0.5476
+  },
+  "market": {
+   "H": 0.6141,
+   "D": 0.2058,
+   "A": 0.1801,
+   "O25": 0.6463,
+   "U25": 0.3537
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 4.57,
+    "edge": 0.0999,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.62,
+    "edge": 0.1852,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.5615,
+   "D": 0.2407,
+   "A": 0.1978,
+   "O25": 0.5476
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.5615,
+     "D": 0.2407,
+     "A": 0.1978,
+     "O25": 0.5476
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 4.57,
+      "edge": 0.0999,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.62,
+      "edge": 0.1852,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-08|Venezia|Sassuolo",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-07",
+  "home": "Venezia",
+  "away": "Sassuolo",
+  "bj_date": "2026-12-08",
+  "bj_time": "01:30",
+  "day": "2026-12-07",
+  "model": {
+   "H": 0.2907,
+   "D": 0.2828,
+   "A": 0.4265,
+   "O25": 0.4269
+  },
+  "market": {
+   "H": 0.4289,
+   "D": 0.266,
+   "A": 0.3052,
+   "O25": 0.5608,
+   "U25": 0.4392
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 3.7,
+    "edge": 0.0462,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.2907,
+   "D": 0.2828,
+   "A": 0.4265,
+   "O25": 0.4269
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.2907,
+     "D": 0.2828,
+     "A": 0.4265,
+     "O25": 0.4269
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 3.7,
+      "edge": 0.0462,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-08|Fiorentina|Cagliari",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-07",
+  "home": "Fiorentina",
+  "away": "Cagliari",
+  "bj_date": "2026-12-08",
+  "bj_time": "03:45",
+  "day": "2026-12-07",
+  "model": {
+   "H": 0.4676,
+   "D": 0.2711,
+   "A": 0.2612,
+   "O25": 0.4587
+  },
+  "market": {
+   "H": 0.6014,
+   "D": 0.2256,
+   "A": 0.173,
+   "O25": 0.5643,
+   "U25": 0.4357
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 4.25,
+    "edge": 0.1524,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.25,
+    "edge": 0.2179,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.4676,
+   "D": 0.2711,
+   "A": 0.2612,
+   "O25": 0.4587
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4676,
+     "D": 0.2711,
+     "A": 0.2612,
+     "O25": 0.4587
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 4.25,
+      "edge": 0.1524,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.25,
+      "edge": 0.2179,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-08|Sevilla|Malaga",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-07",
+  "home": "Sevilla",
+  "away": "Malaga",
+  "bj_date": "2026-12-08",
+  "bj_time": "04:00",
+  "day": "2026-12-07",
+  "model": {
+   "H": 0.6349,
+   "D": 0.2164,
+   "A": 0.1487,
+   "O25": 0.5677
+  },
+  "market": {
+   "H": 0.6847,
+   "D": 0.1962,
+   "A": 0.1192,
+   "O25": 0.5453,
+   "U25": 0.4547
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "A",
+    "odds": 7.5,
+    "edge": 0.1154,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.6349,
+   "D": 0.2164,
+   "A": 0.1487,
+   "O25": 0.5677
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.6349,
+     "D": 0.2164,
+     "A": 0.1487,
+     "O25": 0.5677
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "A",
+      "odds": 7.5,
+      "edge": 0.1154,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-09|Viking FK|Feyenoord",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-08",
+  "home": "Viking FK",
+  "away": "Feyenoord",
+  "bj_date": "2026-12-09",
+  "bj_time": "01:45",
+  "day": "2026-12-08",
+  "model": null,
+  "market": {
+   "H": 0.3545,
+   "D": 0.2379,
+   "A": 0.4076,
+   "O25": 0.713,
+   "U25": 0.287
+  },
+  "call": "A",
+  "picks": [],
+  "context": null,
+  "model_raw": null,
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": null,
+    "call": "A",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-09|Villarreal|Sabah FK",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-08",
+  "home": "Villarreal",
+  "away": "Sabah FK",
+  "bj_date": "2026-12-09",
+  "bj_time": "01:45",
+  "day": "2026-12-08",
+  "model": null,
+  "market": {
+   "H": 0.8385,
+   "D": 0.1043,
+   "A": 0.0572,
+   "O25": 0.7967,
+   "U25": 0.2033
+  },
+  "call": "H",
+  "picks": [],
+  "context": null,
+  "model_raw": null,
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": null,
+    "call": "H",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-09|AEK Athens|Galatasaray",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-08",
+  "home": "AEK Athens",
+  "away": "Galatasaray",
+  "bj_date": "2026-12-09",
+  "bj_time": "04:00",
+  "day": "2026-12-08",
+  "model": null,
+  "market": {
+   "H": 0.3813,
+   "D": 0.2504,
+   "A": 0.3683,
+   "O25": 0.6307,
+   "U25": 0.3693
+  },
+  "call": "H",
+  "picks": [],
+  "context": null,
+  "model_raw": null,
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": null,
+    "call": "H",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-09|Roma|Sporting CP",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-08",
+  "home": "Roma",
+  "away": "Sporting CP",
+  "bj_date": "2026-12-09",
+  "bj_time": "04:00",
+  "day": "2026-12-08",
+  "model": {
+   "H": 0.5604,
+   "D": 0.2115,
+   "A": 0.2281,
+   "O25": 0.5907
+  },
+  "market": {
+   "H": 0.6141,
+   "D": 0.206,
+   "A": 0.1798,
+   "O25": 0.6751,
+   "U25": 0.3249
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "A",
+    "odds": 5.25,
+    "edge": 0.1974,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.8,
+    "edge": 0.146,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.5604,
+   "D": 0.2115,
+   "A": 0.2281,
+   "O25": 0.5907
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.5604,
+     "D": 0.2115,
+     "A": 0.2281,
+     "O25": 0.5907
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "A",
+      "odds": 5.25,
+      "edge": 0.1974,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.8,
+      "edge": 0.146,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-09|Aston Villa|Paris SG",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-08",
+  "home": "Aston Villa",
+  "away": "Paris SG",
+  "bj_date": "2026-12-09",
+  "bj_time": "04:00",
+  "day": "2026-12-08",
+  "model": {
+   "H": 0.1395,
+   "D": 0.1669,
+   "A": 0.6935,
+   "O25": 0.637
+  },
+  "market": {
+   "H": 0.2493,
+   "D": 0.2239,
+   "A": 0.5268,
+   "O25": 0.6751,
+   "U25": 0.3249
+  },
+  "call": "A",
+  "picks": [],
+  "context": null,
+  "model_raw": {
+   "H": 0.1395,
+   "D": 0.1669,
+   "A": 0.6935,
+   "O25": 0.637
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.1395,
+     "D": 0.1669,
+     "A": 0.6935,
+     "O25": 0.637
+    },
+    "call": "A",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-09|Barcelona|Man City",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-08",
+  "home": "Barcelona",
+  "away": "Man City",
+  "bj_date": "2026-12-09",
+  "bj_time": "04:00",
+  "day": "2026-12-08",
+  "model": {
+   "H": 0.588,
+   "D": 0.2038,
+   "A": 0.2081,
+   "O25": 0.5975
+  },
+  "market": {
+   "H": 0.5663,
+   "D": 0.1922,
+   "A": 0.2415,
+   "O25": 0.7993,
+   "U25": 0.2007
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "H",
+    "odds": 1.83,
+    "edge": 0.0761,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.588,
+   "D": 0.2038,
+   "A": 0.2081,
+   "O25": 0.5975
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.588,
+     "D": 0.2038,
+     "A": 0.2081,
+     "O25": 0.5975
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "H",
+      "odds": 1.83,
+      "edge": 0.0761,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-09|Bayern Munich|Slavia Praha",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-08",
+  "home": "Bayern Munich",
+  "away": "Slavia Praha",
+  "bj_date": "2026-12-09",
+  "bj_time": "04:00",
+  "day": "2026-12-08",
+  "model": {
+   "H": 0.9672,
+   "D": 0.022,
+   "A": 0.0108,
+   "O25": 0.909
+  },
+  "market": {
+   "H": 0.834,
+   "D": 0.108,
+   "A": 0.058,
+   "O25": 0.7723,
+   "U25": 0.2277
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "H",
+    "odds": 1.22,
+    "edge": 0.18,
+    "tags": [
+     "价值"
+    ]
+   },
+   {
+    "selection": "O25",
+    "odds": 1.27,
+    "edge": 0.1544,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.9672,
+   "D": 0.022,
+   "A": 0.0108,
+   "O25": 0.909
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.9672,
+     "D": 0.022,
+     "A": 0.0108,
+     "O25": 0.909
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "H",
+      "odds": 1.22,
+      "edge": 0.18,
+      "tags": [
+       "价值"
+      ]
+     },
+     {
+      "selection": "O25",
+      "odds": 1.27,
+      "edge": 0.1544,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-09|Napoli|Club Brugge",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-08",
+  "home": "Napoli",
+  "away": "Club Brugge",
+  "bj_date": "2026-12-09",
+  "bj_time": "04:00",
+  "day": "2026-12-08",
+  "model": {
+   "H": 0.5221,
+   "D": 0.2207,
+   "A": 0.2572,
+   "O25": 0.583
+  },
+  "market": {
+   "H": 0.5564,
+   "D": 0.2188,
+   "A": 0.2249,
+   "O25": 0.6853,
+   "U25": 0.3147
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "A",
+    "odds": 4.3,
+    "edge": 0.1059,
+    "tags": [
+     "价值",
+     "冷门",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.91,
+    "edge": 0.2136,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.5221,
+   "D": 0.2207,
+   "A": 0.2572,
+   "O25": 0.583
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.5221,
+     "D": 0.2207,
+     "A": 0.2572,
+     "O25": 0.583
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "A",
+      "odds": 4.3,
+      "edge": 0.1059,
+      "tags": [
+       "价值",
+       "冷门",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.91,
+      "edge": 0.2136,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-09|Man United|RB Leipzig",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-08",
+  "home": "Man United",
+  "away": "RB Leipzig",
+  "bj_date": "2026-12-09",
+  "bj_time": "04:00",
+  "day": "2026-12-08",
+  "model": {
+   "H": 0.5058,
+   "D": 0.224,
+   "A": 0.2701,
+   "O25": 0.5802
+  },
+  "market": {
+   "H": 0.5081,
+   "D": 0.22,
+   "A": 0.272,
+   "O25": 0.7286,
+   "U25": 0.2714
+  },
+  "call": "H",
+  "picks": [],
+  "context": null,
+  "model_raw": {
+   "H": 0.5058,
+   "D": 0.224,
+   "A": 0.2701,
+   "O25": 0.5802
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.5058,
+     "D": 0.224,
+     "A": 0.2701,
+     "O25": 0.5802
+    },
+    "call": "H",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-10|Betis|Como",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-09",
+  "home": "Betis",
+  "away": "Como",
+  "bj_date": "2026-12-10",
+  "bj_time": "01:45",
+  "day": "2026-12-09",
+  "model": {
+   "H": 0.3785,
+   "D": 0.2367,
+   "A": 0.3847,
+   "O25": 0.5705
+  },
+  "market": {
+   "H": 0.3578,
+   "D": 0.2432,
+   "A": 0.399,
+   "O25": 0.6278,
+   "U25": 0.3722
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "U25",
+    "odds": 2.51,
+    "edge": 0.0779,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.3785,
+   "D": 0.2367,
+   "A": 0.3847,
+   "O25": 0.5705
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.3785,
+     "D": 0.2367,
+     "A": 0.3847,
+     "O25": 0.5705
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "U25",
+      "odds": 2.51,
+      "edge": 0.0779,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-10|Slovan Bratislava|Shakhtar",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-09",
+  "home": "Slovan Bratislava",
+  "away": "Shakhtar",
+  "bj_date": "2026-12-10",
+  "bj_time": "01:45",
+  "day": "2026-12-09",
+  "model": {
+   "H": 0.2966,
+   "D": 0.2296,
+   "A": 0.4738,
+   "O25": 0.5767
+  },
+  "market": {
+   "H": 0.1912,
+   "D": 0.221,
+   "A": 0.5878,
+   "O25": 0.6108,
+   "U25": 0.3892
+  },
+  "call": "A",
+  "picks": [],
+  "context": null,
+  "model_raw": {
+   "H": 0.2966,
+   "D": 0.2296,
+   "A": 0.4738,
+   "O25": 0.5767
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.2966,
+     "D": 0.2296,
+     "A": 0.4738,
+     "O25": 0.5767
+    },
+    "call": "A",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-10|Arsenal|Real Madrid",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-09",
+  "home": "Arsenal",
+  "away": "Real Madrid",
+  "bj_date": "2026-12-10",
+  "bj_time": "04:00",
+  "day": "2026-12-09",
+  "model": {
+   "H": 0.6457,
+   "D": 0.185,
+   "A": 0.1693,
+   "O25": 0.6153
+  },
+  "market": {
+   "H": 0.4396,
+   "D": 0.2377,
+   "A": 0.3226,
+   "O25": 0.6269,
+   "U25": 0.3731
+  },
+  "call": "H",
+  "picks": [],
+  "context": null,
+  "model_raw": {
+   "H": 0.6457,
+   "D": 0.185,
+   "A": 0.1693,
+   "O25": 0.6153
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.6457,
+     "D": 0.185,
+     "A": 0.1693,
+     "O25": 0.6153
+    },
+    "call": "H",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-10|PSV|Ath Madrid",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-09",
+  "home": "PSV",
+  "away": "Ath Madrid",
+  "bj_date": "2026-12-10",
+  "bj_time": "04:00",
+  "day": "2026-12-09",
+  "model": {
+   "H": 0.3831,
+   "D": 0.2367,
+   "A": 0.3802,
+   "O25": 0.5705
+  },
+  "market": {
+   "H": 0.2745,
+   "D": 0.2245,
+   "A": 0.501,
+   "O25": 0.6975,
+   "U25": 0.3025
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "H",
+    "odds": 3.57,
+    "edge": 0.3675,
+    "tags": [
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.3831,
+   "D": 0.2367,
+   "A": 0.3802,
+   "O25": 0.5705
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.3831,
+     "D": 0.2367,
+     "A": 0.3802,
+     "O25": 0.5705
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "H",
+      "odds": 3.57,
+      "edge": 0.3675,
+      "tags": [
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-10|Lens|Bodo/Glimt",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-09",
+  "home": "Lens",
+  "away": "Bodo/Glimt",
+  "bj_date": "2026-12-10",
+  "bj_time": "04:00",
+  "day": "2026-12-09",
+  "model": {
+   "H": 0.3801,
+   "D": 0.2367,
+   "A": 0.3832,
+   "O25": 0.5705
+  },
+  "market": {
+   "H": 0.4363,
+   "D": 0.2391,
+   "A": 0.3245,
+   "O25": 0.6975,
+   "U25": 0.3025
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "A",
+    "odds": 3.07,
+    "edge": 0.1763,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.3801,
+   "D": 0.2367,
+   "A": 0.3832,
+   "O25": 0.5705
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.3801,
+     "D": 0.2367,
+     "A": 0.3832,
+     "O25": 0.5705
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "A",
+      "odds": 3.07,
+      "edge": 0.1763,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-10|Dortmund|Inter",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-09",
+  "home": "Dortmund",
+  "away": "Inter",
+  "bj_date": "2026-12-10",
+  "bj_time": "04:00",
+  "day": "2026-12-09",
+  "model": {
+   "H": 0.432,
+   "D": 0.2345,
+   "A": 0.3335,
+   "O25": 0.572
+  },
+  "market": {
+   "H": 0.3737,
+   "D": 0.2489,
+   "A": 0.3775,
+   "O25": 0.6688,
+   "U25": 0.3312
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "H",
+    "odds": 2.66,
+    "edge": 0.1492,
+    "tags": [
+     "价值"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.8,
+    "edge": 0.1983,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.432,
+   "D": 0.2345,
+   "A": 0.3335,
+   "O25": 0.572
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.432,
+     "D": 0.2345,
+     "A": 0.3335,
+     "O25": 0.572
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "H",
+      "odds": 2.66,
+      "edge": 0.1492,
+      "tags": [
+       "价值"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.8,
+      "edge": 0.1983,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-10|LASK|Fenerbahce",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-09",
+  "home": "LASK",
+  "away": "Fenerbahce",
+  "bj_date": "2026-12-10",
+  "bj_time": "04:00",
+  "day": "2026-12-09",
+  "model": null,
+  "market": {
+   "H": 0.3406,
+   "D": 0.2523,
+   "A": 0.4071,
+   "O25": 0.6414,
+   "U25": 0.3586
+  },
+  "call": "A",
+  "picks": [],
+  "context": null,
+  "model_raw": null,
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": null,
+    "call": "A",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-10|Stuttgart|Lille",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-09",
+  "home": "Stuttgart",
+  "away": "Lille",
+  "bj_date": "2026-12-10",
+  "bj_time": "04:00",
+  "day": "2026-12-09",
+  "model": {
+   "H": 0.2996,
+   "D": 0.2301,
+   "A": 0.4703,
+   "O25": 0.5763
+  },
+  "market": {
+   "H": 0.5725,
+   "D": 0.2147,
+   "A": 0.2128,
+   "O25": 0.6578,
+   "U25": 0.3422
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "D",
+    "odds": 4.6,
+    "edge": 0.0586,
+    "tags": [
+     "价值",
+     "高赔"
+    ]
+   },
+   {
+    "selection": "U25",
+    "odds": 2.68,
+    "edge": 0.1355,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.2996,
+   "D": 0.2301,
+   "A": 0.4703,
+   "O25": 0.5763
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.2996,
+     "D": 0.2301,
+     "A": 0.4703,
+     "O25": 0.5763
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "D",
+      "odds": 4.6,
+      "edge": 0.0586,
+      "tags": [
+       "价值",
+       "高赔"
+      ]
+     },
+     {
+      "selection": "U25",
+      "odds": 2.68,
+      "edge": 0.1355,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "CL|2026-12-10|Liverpool|Porto",
+  "league": "CL",
+  "league_name": "欧冠",
+  "date": "2026-12-09",
+  "home": "Liverpool",
+  "away": "Porto",
+  "bj_date": "2026-12-10",
+  "bj_time": "04:00",
+  "day": "2026-12-09",
+  "model": {
+   "H": 0.5778,
+   "D": 0.2068,
+   "A": 0.2154,
+   "O25": 0.5949
+  },
+  "market": {
+   "H": 0.6686,
+   "D": 0.1883,
+   "A": 0.1431,
+   "O25": 0.6558,
+   "U25": 0.3442
+  },
+  "call": "H",
+  "picks": [
+   {
+    "selection": "U25",
+    "odds": 2.66,
+    "edge": 0.0776,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.5778,
+   "D": 0.2068,
+   "A": 0.2154,
+   "O25": 0.5949
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.5778,
+     "D": 0.2068,
+     "A": 0.2154,
+     "O25": 0.5949
+    },
+    "call": "H",
+    "picks": [
+     {
+      "selection": "U25",
+      "odds": 2.66,
+      "edge": 0.0776,
+      "tags": [
+       "价值"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "I1|2026-12-12|Udinese|Frosinone",
+  "league": "I1",
+  "league_name": "意甲",
+  "date": "2026-12-11",
+  "home": "Udinese",
+  "away": "Frosinone",
+  "bj_date": "2026-12-12",
+  "bj_time": "03:45",
+  "day": "2026-12-11",
+  "model": {
+   "H": 0.3228,
+   "D": 0.2414,
+   "A": 0.4358,
+   "O25": 0.6838
+  },
+  "market": {
+   "H": 0.3345,
+   "D": 0.2436,
+   "A": 0.4219,
+   "O25": 0.6505,
+   "U25": 0.3495
+  },
+  "call": "A",
+  "picks": [],
+  "context": null,
+  "model_raw": {
+   "H": 0.3228,
+   "D": 0.2414,
+   "A": 0.4358,
+   "O25": 0.6838
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.3228,
+     "D": 0.2414,
+     "A": 0.4358,
+     "O25": 0.6838
+    },
+    "call": "A",
+    "picks": []
+   }
+  }
+ },
+ {
+  "id": "SP1|2026-12-12|Elche|Sevilla",
+  "league": "SP1",
+  "league_name": "西甲",
+  "date": "2026-12-11",
+  "home": "Elche",
+  "away": "Sevilla",
+  "bj_date": "2026-12-12",
+  "bj_time": "04:00",
+  "day": "2026-12-11",
+  "model": {
+   "H": 0.4284,
+   "D": 0.2645,
+   "A": 0.3071,
+   "O25": 0.554
+  },
+  "market": {
+   "H": 0.2864,
+   "D": 0.2736,
+   "A": 0.44,
+   "O25": 0.4751,
+   "U25": 0.5249
+  },
+  "call": "A",
+  "picks": [
+   {
+    "selection": "O25",
+    "odds": 2.06,
+    "edge": 0.1412,
+    "tags": [
+     "价值"
+    ]
+   }
+  ],
+  "context": null,
+  "model_raw": {
+   "H": 0.4284,
+   "D": 0.2645,
+   "A": 0.3071,
+   "O25": 0.554
+  },
+  "ctx_adj": null,
+  "session": "am",
+  "result": null,
+  "versions": {
+   "am": {
+    "model": {
+     "H": 0.4284,
+     "D": 0.2645,
+     "A": 0.3071,
+     "O25": 0.554
+    },
+    "call": "A",
+    "picks": [
+     {
+      "selection": "O25",
+      "odds": 2.06,
+      "edge": 0.1412,
       "tags": [
        "价值"
       ]
