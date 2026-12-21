@@ -13040,7 +13040,8 @@
      "0"
     ],
     "r9": null,
-    "result": null
+    "result": "3",
+    "score": "2:1"
    },
    {
     "no": 2,
@@ -13061,7 +13062,8 @@
     "r9": [
      "1"
     ],
-    "result": null
+    "result": "1",
+    "score": "2:2"
    },
    {
     "no": 3,
@@ -13082,7 +13084,8 @@
     "r9": [
      "3"
     ],
-    "result": null
+    "result": "3",
+    "score": "3:2"
    },
    {
     "no": 4,
@@ -13103,7 +13106,8 @@
     "r9": [
      "3"
     ],
-    "result": null
+    "result": "3",
+    "score": "2:1"
    },
    {
     "no": 5,
@@ -13124,7 +13128,8 @@
     "r9": [
      "0"
     ],
-    "result": null
+    "result": "0",
+    "score": "1:5"
    },
    {
     "no": 6,
@@ -13145,7 +13150,8 @@
     "r9": [
      "3"
     ],
-    "result": null
+    "result": "3",
+    "score": "2:1"
    },
    {
     "no": 7,
@@ -13166,7 +13172,8 @@
     "r9": [
      "3"
     ],
-    "result": null
+    "result": "3",
+    "score": "1:0"
    },
    {
     "no": 8,
@@ -13187,7 +13194,8 @@
     "r9": [
      "3"
     ],
-    "result": null
+    "result": "0",
+    "score": "1:2"
    },
    {
     "no": 9,
@@ -13206,7 +13214,8 @@
      "0"
     ],
     "r9": null,
-    "result": null
+    "result": "0",
+    "score": "0:2"
    },
    {
     "no": 10,
@@ -13225,7 +13234,8 @@
      "1"
     ],
     "r9": null,
-    "result": null
+    "result": "1",
+    "score": "2:2"
    },
    {
     "no": 11,
@@ -13245,7 +13255,8 @@
      "0"
     ],
     "r9": null,
-    "result": null
+    "result": "0",
+    "score": "0:2"
    },
    {
     "no": 12,
@@ -13268,7 +13279,8 @@
      "3",
      "0"
     ],
-    "result": null
+    "result": "3",
+    "score": "2:0"
    },
    {
     "no": 13,
@@ -13287,7 +13299,8 @@
      "1"
     ],
     "r9": null,
-    "result": null
+    "result": "3",
+    "score": "1:0"
    },
    {
     "no": 14,
@@ -13308,9 +13321,10 @@
     "r9": [
      "0"
     ],
-    "result": null
+    "result": "1",
+    "score": "0:0"
    }
   ],
-  "settled": false
+  "settled": true
  }
 ]
